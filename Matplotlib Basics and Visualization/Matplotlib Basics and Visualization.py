@@ -7,19 +7,19 @@ print(x)
 y = x**2
 print(y)
 
-# plt.plot(x,y)
-# plt.title("Hello")
-# plt.xlabel("x-axis")
-# plt.ylabel("y-axis")
-# plt.show()
+plt.plot(x,y)
+plt.title("Hello")
+plt.xlabel("x-axis")
+plt.ylabel("y-axis")
+plt.show()
 
 #subplots
-# plt.subplot(2,2,1)
-# plt.subplot(2,2,4)
-# plt.plot(x,y)
-# plt.subplot(2,2,2)
-# plt.subplot(2,2,3)
-# plt.show()
+plt.subplot(2,2,1)
+plt.subplot(2,2,4)
+plt.plot(x,y)
+plt.subplot(2,2,2)
+plt.subplot(2,2,3)
+plt.show()
 
 #Object Oriented Way
 
